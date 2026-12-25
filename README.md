@@ -56,75 +56,75 @@ The traditional **Enterprise Service Bus (ESB)** market is valued at approximate
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code, self-hostable workflow automation and iPaaS platform bridging REST webhooks, XML/JSON transformations, SaaS APIs, and AI-driven orchestration.
 
-- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native, high-performance open-source API gateway handling protocol transcoding, JWT/OIDC/mTLS security, rate limiting, and dynamic upstream service routing.
 
-- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Foundational open-source distributed event streaming platform serving as the modern asynchronous backbone for event-driven Service-Oriented Architectures.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source no-code business automation and iPaaS tool with extensible TypeScript pieces for connecting APIs, webhooks, and enterprise SaaS apps.
 
-- **[Dapr (`dapr/dapr`)](https://github.com/dapr/dapr)** [![GitHub stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
+- **[Dapr (`dapr/dapr`)](https://github.com/dapr/dapr)** [![GitHub_Stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
   Portable, event-driven runtime for building resilient microservices and SOA workflows with built-in pub/sub, state management, and service-to-service invocation.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Durable execution and saga orchestration engine replacing legacy BPEL servers for long-running, fault-tolerant SOA business processes.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, flow-based programming tool for wiring together hardware devices, APIs, MQTT/AMQP brokers, and online services.
 
-- **[NATS Server (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+- **[NATS Server (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub_Stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   High-performance, cloud-native messaging system and JetStream persistence engine for distributed SOA, edge computing, and microservices.
 
-- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time, high-performance open-source API gateway supporting SOAP-to-REST/gRPC transcoding, traffic splitting, and observability.
 
-- **[RabbitMQ (`rabbitmq/rabbitmq-server`)](https://github.com/rabbitmq/rabbitmq-server)** [![GitHub stars](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server?style=social&color=white)](https://github.com/rabbitmq/rabbitmq-server/stargazers)  
+- **[RabbitMQ (`rabbitmq/rabbitmq-server`)](https://github.com/rabbitmq/rabbitmq-server)** [![GitHub_Stars](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server?style=social&color=white)](https://github.com/rabbitmq/rabbitmq-server/stargazers)  
   Widely deployed open-source message broker supporting AMQP, MQTT, STOMP, and flexible routing topologies for enterprise messaging.
 
-- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Flagship open-source Java integration framework implementing all Enterprise Integration Patterns (EIP) across 300+ components (SOAP/CXF, JMS, Kafka, SAP, JDBC, REST, AMQP, AS4, FTP) with Camel K and Kamelets.
 
-- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Comprehensive open-source visual dataflow and system mediation platform engineered for enterprise routing, schema conversion, backpressure control, and end-to-end provenance across HTTP, JDBC, Kafka, and SFTP.
 
-- **[Camunda 7 Community (`camunda/camunda-bpm-platform`)](https://github.com/camunda/camunda-bpm-platform)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda-bpm-platform?style=social&color=white)](https://github.com/camunda/camunda-bpm-platform/stargazers)  
+- **[Camunda 7 Community (`camunda/camunda-bpm-platform`)](https://github.com/camunda/camunda-bpm-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda-bpm-platform?style=social&color=white)](https://github.com/camunda/camunda-bpm-platform/stargazers)  
   Open-source BPMN 2.0 workflow and decision automation engine for orchestrating complex enterprise SOA processes and human tasks.
 
-- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** [![GitHub stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
+- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** [![GitHub_Stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
   Open-source federated service gateway unifying legacy SOAP/WSDL endpoints, OpenAPI/REST services, gRPC, SQL databases, and Kafka streams behind a single type-safe GraphQL layer.
 
-- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Visual open-source data orchestration and metadata-driven ETL/integration platform for building portable data pipelines.
 
-- **[Apache ActiveMQ Artemis (`apache/activemq-artemis`)](https://github.com/apache/activemq-artemis)** [![GitHub stars](https://img.shields.io/github/stars/apache/activemq-artemis?style=social&color=white)](https://github.com/apache/activemq-artemis/stargazers)  
+- **[Apache ActiveMQ Artemis (`apache/activemq-artemis`)](https://github.com/apache/activemq-artemis)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/activemq-artemis?style=social&color=white)](https://github.com/apache/activemq-artemis/stargazers)  
   High-performance, non-blocking multi-protocol message broker supporting JMS, AMQP, STOMP, MQTT, and OpenWire for enterprise ESB backbones.
 
-- **[Apache Karaf (`apache/karaf`)](https://github.com/apache/karaf)** [![GitHub stars](https://img.shields.io/github/stars/apache/karaf?style=social&color=white)](https://github.com/apache/karaf/stargazers)  
+- **[Apache Karaf (`apache/karaf`)](https://github.com/apache/karaf)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/karaf?style=social&color=white)](https://github.com/apache/karaf/stargazers)  
   Lightweight, polymorphic OSGi-based runtime container widely used to host Apache Camel routes, CXF services, and modular enterprise middleware.
 
-- **[Smooks (`smooks/smooks`)](https://github.com/smooks/smooks)** [![GitHub stars](https://img.shields.io/github/stars/smooks/smooks?style=social&color=white)](https://github.com/smooks/smooks/stargazers)  
+- **[Smooks (`smooks/smooks`)](https://github.com/smooks/smooks)** [![GitHub_Stars](https://img.shields.io/github/stars/smooks/smooks?style=social&color=white)](https://github.com/smooks/smooks/stargazers)  
   Extensible open-source Java framework for building event-driven XML, EDI (EDIFACT/X12), CSV, and JSON message transformation pipelines inside Apache Camel and ESB flows.
 
-- **[WSO2 Micro Integrator (`wso2/micro-integrator`)](https://github.com/wso2/micro-integrator)** [![GitHub stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
+- **[WSO2 Micro Integrator (`wso2/micro-integrator`)](https://github.com/wso2/micro-integrator)** [![GitHub_Stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
   Cloud-native, open-source Enterprise Service Bus (ESB) runtime featuring visual VS Code sequence design, message mediation, XSLT/JSON transformations, and legacy SOAP/REST service orchestration.
 
-- **[Apache ServiceMix (`apache/servicemix`)](https://github.com/apache/servicemix)** [![GitHub stars](https://img.shields.io/github/stars/apache/servicemix?style=social&color=white)](https://github.com/apache/servicemix/stargazers)  
+- **[Apache ServiceMix (`apache/servicemix`)](https://github.com/apache/servicemix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/servicemix?style=social&color=white)](https://github.com/apache/servicemix/stargazers)  
   Flexible, open-source integration container unifying Apache Camel, Apache CXF, Apache ActiveMQ, and Apache Karaf into a full-featured ESB.
 
-- **[Bots EDI (`bots-edi/bots`)](https://github.com/bots-edi/bots)** [![GitHub stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
+- **[Bots EDI (`bots-edi/bots`)](https://github.com/bots-edi/bots)** [![GitHub_Stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
   Open-source B2B Electronic Data Interchange (EDI) translator supporting EDIFACT, ANSI X12, Tradacoms, and XML for automated supply-chain and ERP order mediation.
 
-- **[Kaoto (`KaotoIO/kaoto`)](https://github.com/KaotoIO/kaoto)** [![GitHub stars](https://img.shields.io/github/stars/KaotoIO/kaoto?style=social&color=white)](https://github.com/KaotoIO/kaoto/stargazers)  
+- **[Kaoto (`KaotoIO/kaoto`)](https://github.com/KaotoIO/kaoto)** [![GitHub_Stars](https://img.shields.io/github/stars/KaotoIO/kaoto?style=social&color=white)](https://github.com/KaotoIO/kaoto/stargazers)  
   Visual open-source integration designer providing a drag-and-drop low-code editor for building Apache Camel routes and Kamelets.
 
-- **[Apache Synapse (`apache/synapse`)](https://github.com/apache/synapse)** [![GitHub stars](https://img.shields.io/github/stars/apache/synapse?style=social&color=white)](https://github.com/apache/synapse/stargazers)  
+- **[Apache Synapse (`apache/synapse`)](https://github.com/apache/synapse)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/synapse?style=social&color=white)](https://github.com/apache/synapse/stargazers)  
   Lightweight, high-performance open-source Enterprise Service Bus (ESB) and mediation engine for XML/SOAP/REST routing and transformation.
 
 ---
@@ -154,4 +154,13 @@ Thank you for exploring **Awesome Enterprise Service Bus & SOA**! If you found t
 
 ## ⚖️ Disclaimer
 
-Pricing, free-tier limits, company revenue/valuation figures, and GitHub star counts are compiled from public sources and may change over time. Always verify current terms directly with the respective vendor or repository.
+Pricing, free-tier limits, company revenue/valuation figures, and GitHub Stars_Counts are compiled from public sources and may change over time. Always verify current terms directly with the respective vendor or repository.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Service-Bus-SOA&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Service-Bus-SOA_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Service-Bus-SOA_growth.svg">
+  </picture>
+</a>
