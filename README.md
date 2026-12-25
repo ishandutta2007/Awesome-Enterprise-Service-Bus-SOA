@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle SOA Suite & Oracle Integration 3 (OIC)](https://oracle.com)**  
-
-  Enterprise-grade Service-Oriented Architecture and integration platform uniting BPEL process orchestration, Oracle Service Bus (OSB) mediation, B2B/EDI adapters, and cloud iPaaS connectivity.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and ESB platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via Mule runtime engines and DataWeave transformations.
-
-
-
-- **[IBM App Connect Enterprise (formerly IBM Integration Bus)](https://ibm.com)**  
-
-  Hybrid enterprise integration and ESB suite connecting applications across on-premises and multi-cloud environments with pre-built smart connectors and visual message flows.
-
-
-
-- **[TIBCO ActiveMatrix BusinessWorks & Cloud Integration](https://tibco.com)**  
-
-  Mission-critical enterprise integration platform renowned for high-throughput service orchestration, zero-coding visual development, and hybrid container/on-prem deployment.
-
-
-
-- **[WSO2 Enterprise Integrator / Choreo & Micro Integrator](https://wso2.com)**  
-
-  Cloud-native enterprise integration platform uniting API management, Micro Integrator ESB, Ballerina integration language, and SaaS Choreo control plane.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and service integration suite combining low-code visual pipelines, API gateways, Master Data Hub synchronization, and distributed hybrid runtime Atoms.
-
-
-
-- **[Software AG webMethods (by IBM)](https://ibm.com)**  
-
-  Enterprise ESB, B2B/EDI gateway, and API management suite providing hybrid integration, managed file transfer (MFT), and microservices runtime governance.
-
-
-
-- **[Red Hat Application Foundations (formerly Red Hat Fuse)](https://redhat.com)**  
-
-  Commercial enterprise support and hardened builds of Apache Camel, Apache Kafka (AMQ Streams), and Debezium for distributed hybrid integration.
-
-
-
-- **[Apache Camel Commercial Distributions (OpenLogic / Red Hat / Kaoto)](https://apache.org)**  
-
-  Enterprise-supported distributions and visual designers around Apache Camel offering 24/7 production SLAs, CVE backports, and enterprise SAP/mainframe connectors.
-
-
-
-- **[Solace PubSub+ Event Broker & Event Mesh](https://solace.com)**  
-
-  Enterprise event-driven SOA broker supporting dynamic topic routing and protocol translation across JMS, AMQP, MQTT, REST, and WebSockets in real time.
+| Product | Description | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle SOA Suite & Oracle Integration 3 (OIC)](https://oracle.com)** | Enterprise-grade Service-Oriented Architecture and integration platform uniting BPEL process orchestration, Oracle Service Bus (OSB) mediation, B2B/EDI adapters, and cloud iPaaS connectivity. | Starts at ~$0.64/hr (Standard) or ~$1.29/hr (Enterprise) per Message Pack (5,000 msgs/hr; 20,000 msgs/hr BYOL), billed 24/7 (~$460+/mo) | 30-day OCI Free Trial with $300 in cloud credits (OIC is not included in Always Free tier) |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and ESB platform bridging legacy mainframes, SAP, Salesforce, databases, and cloud services via Mule runtime engines and DataWeave transformations. | Starts at $2,000/mo ($24,000/yr billed annually) for entry-level packages, scaling with Mule Credits | 30-day free trial with full portfolio access; no credit card required |
+| **[IBM App Connect Enterprise (formerly IBM Integration Bus)](https://ibm.com)** | Hybrid enterprise integration and ESB suite connecting applications across on-premises and multi-cloud environments with pre-built smart connectors and visual message flows. | Starts at ~$2,772/yr (~$231/mo) for 100k flow runs/yr, or ~$9,252/yr for 10k VPC hours/yr (SaaS on AWS) | 30-day free trial on AWS Marketplace; no permanent free-forever production tier |
+| **[TIBCO ActiveMatrix BusinessWorks & Cloud Integration](https://tibco.com)** | Mission-critical enterprise integration platform renowned for high-throughput service orchestration, zero-coding visual development, and hybrid container/on-prem deployment. | Enterprise annual subscription (starts in tens of thousands $/yr; quote-based by vCPU/app instances) | No self-service public free trial; 30-day trial available for adjacent API Management or sales-assisted PoC |
+| **[WSO2 Enterprise Integrator / Choreo & Micro Integrator](https://wso2.com)** | Cloud-native enterprise integration platform uniting API management, Micro Integrator ESB, Ballerina integration language, and SaaS Choreo control plane. | Starts at $150/component/mo (Pay-As-You-Go) plus infrastructure usage | Free-forever tier: 1 project, up to 5 components, $100/mo infrastructure credits, 2 environments (plus 30-day trial) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and service integration suite combining low-code visual pipelines, API gateways, Master Data Hub synchronization, and distributed hybrid runtime Atoms. | Starts at $99/mo (Pay-As-You-Go) + $0.05 per Boomi Message | 30-day free trial: unlimited processes/connections, test mode capped at 100 docs or 10 MB/execution, no prod scheduling |
+| **[Software AG webMethods (by IBM)](https://ibm.com)** | Enterprise ESB, B2B/EDI gateway, and API management suite providing hybrid integration, managed file transfer (MFT), and microservices runtime governance. | Enterprise annual subscription (quote-based by deployment type and transaction/MFT volume) | 30-day cloud evaluation trial via IBM (capped B2B transactions and protocol restrictions) |
+| **[Red Hat Application Foundations (formerly Red Hat Fuse)](https://redhat.com)** | Commercial enterprise support and hardened builds of Apache Camel, Apache Kafka (AMQ Streams), and Debezium for distributed hybrid integration. | Starts at ~$4,100/yr for a standard 2-core / 4-vCPU subscription | Free-forever Red Hat Developer Subscription ($0) for local dev/non-prod; 60-day evaluation for OpenShift |
+| **[Apache Camel Commercial Distributions (OpenLogic / Red Hat / Kaoto)](https://apache.org)** | Enterprise-supported distributions and visual designers around Apache Camel offering 24/7 production SLAs, CVE backports, and enterprise SAP/mainframe connectors. | Enterprise support contract (OpenLogic quote-based by nodes/SLA; Red Hat starts ~$4,100/yr per 2-core block) | Open-source Apache Camel is free forever (Apache 2.0); OpenLogic offers a free readiness consultation |
+| **[Solace PubSub+ Event Broker & Event Mesh](https://solace.com)** | Enterprise event-driven SOA broker supporting dynamic topic routing and protocol translation across JMS, AMQP, MQTT, REST, and WebSockets in real time. | Cloud tiers via AWS/Azure/GCP Marketplace or quote; self-managed Standard Edition is $0 | 15–30 day Solace Cloud trial (Enterprise-100 sandbox); self-managed Standard Edition free forever (1,000 connections, 10k msgs/s, 1 VPN, 800 GB spool) |
 
 
 
